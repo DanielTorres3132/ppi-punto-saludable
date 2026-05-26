@@ -61,3 +61,9 @@ php artisan serve
 ```
 
 La aplicacion quedara disponible normalmente en `http://127.0.0.1:8000`.
+
+Conforma equipo de trabajo
+Linda Estefania Moreno
+Evelin Cristina Montoya
+Kevin Andres Pineda
+Daniel Molina Torres
